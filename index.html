@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>2026年12月24–27日 臺北行程</title>
+  <meta name="description" content="2026年12月24日至27日臺北行程。航班、住宿、接送與餐廳依訂位通知整理，並分開標示建議、選配與請再確認事項。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@560;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #101411;
+      --ink-2: #1a211c;
+      --paper: #f4eee4;
+      --paper-2: #e9e0d1;
+      --gold: #c6a15a;
+      --gold-2: #f0e2c0;
+      --text: #1c1814;
+      --muted: #5c554c;
+      --line: rgba(28, 24, 20, 0.12);
+      --ok: #0f513c;
+      --ok-bg: #e4f3ec;
+      --suggest: #6a4514;
+      --suggest-bg: #f6ecd9;
+      --opt: #243e62;
+      --opt-bg: #e7eef6;
+      --check: #7a2e16;
+      --check-bg: #f8e6dc;
+      --closed: #3f3833;
+      --closed-bg: #ece7e2;
+      --shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1200px 500px at 80% -10%, rgba(198, 161, 90, 0.16), transparent 55%),
+        var(--ink);
+      color: var(--gold-2);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    ::selection { background: #e4c98a; color: #1a140c; }
+    a { color: inherit; }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--paper);
+      color: var(--text);
+      padding: 0.5rem 0.8rem;
+      z-index: 50;
+    }
+    .skip:focus { top: 0.6rem; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 1rem;
+      background: rgba(16, 20, 17, 0.92);
+      border-bottom: 1px solid rgba(198, 161, 90, 0.28);
+      backdrop-filter: blur(10px);
+    }
+    .brand {
+      font-family: "Noto Serif TC", "Songti TC", serif;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+      font-size: 0.95rem;
+    }
+    .nav {
+      display: flex;
+      gap: 0.35rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-left: auto;
+    }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a, .stage-nav button, .fallback button {
+      appearance: none;
+      border: 1px solid rgba(198, 161, 90, 0.45);
+      background: transparent;
+      color: var(--gold-2);
+      border-radius: 999px;
+      padding: 0.38rem 0.72rem;
+      font: inherit;
+      font-size: 0.86rem;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .nav a:hover, .stage-nav button:hover, .fallback button:hover,
+    .nav a:focus-visible, .stage-nav button:focus-visible, .fallback button:focus-visible {
+      border-color: var(--gold-2);
+      outline: 2px solid var(--gold-2);
+      outline-offset: 2px;
+    }
+    .nav a[aria-current="true"], .stage-nav button[aria-current="true"] {
+      background: var(--gold);
+      color: #1a140c;
+      border-color: var(--gold);
+    }
+
+    .wrap { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; }
+    header.hero { padding: 2.4rem 0 1.2rem; }
+    .eyebrow {
+      margin: 0 0 0.6rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      color: var(--gold);
+    }
+    h1 {
+      font-family: "Noto Serif TC", "Songti TC", serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 6vw, 3.6rem);
+      line-height: 1.2;
+      margin: 0 0 0.8rem;
+      color: #f7f1e6;
+    }
+    .lede { max-width: 42rem; margin: 0; color: #ddd2c0; }
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.6rem;
+      margin: 1.3rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .facts li {
+      border: 1px solid rgba(198, 161, 90, 0.28);
+      border-radius: 12px;
+      padding: 0.7rem 0.85rem;
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .facts strong { display: block; color: #fff; font-size: 0.98rem; }
+    .facts span { color: #cbbfaa; font-size: 0.88rem; }
+
+    .legend { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
+
+    .stage {
+      position: relative;
+      height: clamp(300px, 54vw, 520px);
+      margin: 0.4rem 0 1.4rem;
+      border-radius: 22px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 110%, rgba(198, 161, 90, 0.2), transparent 46%),
+        linear-gradient(180deg, #171d19, #0c0f0d);
+      box-shadow: var(--shadow);
+    }
+    #journey { width: 100%; height: 100%; display: block; touch-action: pan-y; }
+    .stage-nav {
+      display: flex;
+      gap: 0.4rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin: 0.75rem 0 0.35rem;
+    }
+    .stage-note {
+      margin: -0.6rem 0 1.2rem;
+      color: #cbbfaa;
+      font-size: 0.92rem;
+    }
+    .fallback {
+      height: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.7rem;
+      padding: 0.85rem;
+    }
+    .fallback[hidden], #journey[hidden] { display: none; }
+    .fallback article {
+      margin: 0;
+      background: linear-gradient(180deg, #f7f1e6, #e5d8c2);
+      color: var(--text);
+      border-radius: 16px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    .fallback .d {
+      font-family: "Noto Serif TC", serif;
+      font-size: 1.5rem;
+      margin: 0;
+    }
+    .fallback p { margin: 0.35rem 0 0.8rem; color: var(--muted); font-size: 0.92rem; }
+    .fallback button { align-self: flex-start; color: var(--text); border-color: rgba(28, 24, 20, 0.3); }
+
+    .sheet {
+      background: var(--paper);
+      color: var(--text);
+      border-radius: 22px;
+      padding: 1.15rem 1rem 1.3rem;
+      margin: 0 0 1rem;
+    }
+    h2 {
+      font-family: "Noto Serif TC", "Songti TC", serif;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.3;
+      margin: 0;
+    }
+    h3 { margin: 0 0 0.35rem; font-size: 1.12rem; line-height: 1.4; }
+    p { margin: 0.35rem 0; }
+    .sub { color: var(--muted); margin-top: 0.35rem; }
+
+    .caveat-list, .ref-list { list-style: none; margin: 0.9rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+    .caveat-list li, .item, .ref-list li {
+      background: #fffdf9;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 0.85rem 0.9rem;
+    }
+    .caveat-list strong { display: block; margin-bottom: 0.15rem; }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 0.12rem 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.6;
+    }
+    .ok { background: var(--ok-bg); color: var(--ok); }
+    .suggest { background: var(--suggest-bg); color: var(--suggest); }
+    .opt { background: var(--opt-bg); color: var(--opt); }
+    .check { background: var(--check-bg); color: var(--check); }
+    .closed { background: var(--closed-bg); color: var(--closed); }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.4rem; }
+
+    .day { scroll-margin-top: 4.5rem; }
+    .day-head {
+      background: var(--paper);
+      padding: 0.15rem 0 0.7rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.8rem;
+      align-items: baseline;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 0.9rem;
+    }
+    .day-head span { color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .timeline { display: grid; gap: 0.7rem; }
+    .item { display: grid; gap: 0.25rem 1rem; }
+    .when { color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 700; }
+    .when time { color: var(--text); font-size: 1.02rem; }
+    .meta { margin: 0.45rem 0 0; padding: 0; list-style: none; }
+    .meta li { margin: 0.15rem 0; }
+    .note {
+      margin-top: 0.65rem;
+      padding-top: 0.55rem;
+      border-top: 1px dashed rgba(28, 24, 20, 0.16);
+      color: #3f3832;
+      font-size: 0.95rem;
+    }
+    .quiet { font-size: 0.92rem; color: var(--muted); }
+    a.ext {
+      color: #1f4f3d;
+      font-weight: 700;
+      text-underline-offset: 0.18em;
+    }
+    .noscript {
+      background: #f8e6dc;
+      color: #7a2e16;
+      padding: 0.8rem 1rem;
+      border-radius: 12px;
+    }
+
+    footer {
+      color: #cbbfaa;
+      padding: 0.4rem 0 2.4rem;
+      font-size: 0.92rem;
+    }
+
+    @media (min-width: 720px) {
+      .wrap { width: min(1080px, calc(100% - 3rem)); }
+      .sheet { padding: 1.5rem 1.5rem 1.6rem; }
+      .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .item { grid-template-columns: 8.2rem 1fr; }
+      .caveat-list { grid-template-columns: 1fr 1fr; }
+      header.hero { padding-top: 3.2rem; }
+    }
+    @media (max-width: 719px) {
+      .fallback { grid-template-columns: 1fr 1fr; }
+      .day-head span { font-size: 0.82rem; }
+    }
+    @media (max-width: 380px) {
+      .fallback { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: white; color: black; }
+      .topbar, .stage, .skip { display: none !important; }
+      .sheet { break-inside: avoid; box-shadow: none; }
+      a.ext { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#must-read">跳至行前須知</a>
+  <div class="topbar">
+    <div class="brand">臺北四日</div>
+    <nav class="nav" aria-label="頁面區塊">
+      <a href="#must-read">須知</a>
+      <a href="#day-24">24</a>
+      <a href="#day-25">25</a>
+      <a href="#day-26">26</a>
+      <a href="#day-27">27</a>
+      <a href="#quick">速查</a>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    <header class="hero">
+      <p class="eyebrow">2026 · 12.24 週四 — 12.27 週日</p>
+      <h1>冬至剛過，四日臺北</h1>
+      <p class="lede">澳門往返。第一晚住北投，其後兩晚住大直。時間都是當地時間；澳門與臺灣同為 UTC+8。這份頁面只整理訂位通知裡已經寫下的事項，並把建議、選配與尚待核對的內容分開。</p>
+      <ul class="facts">
+        <li><strong>JX202</strong><span>24 日 10:45 澳門起飛</span></li>
+        <li><strong>北投 1 晚</strong><span>亞太飯店，25 日 11:00 前退房</span></li>
+        <li><strong>大直 2 晚</strong><span>薇閣，27 日 12:00 前退房</span></li>
+        <li><strong>JX205</strong><span>27 日 17:25 桃園起飛</span></li>
+      </ul>
+      <div class="legend" aria-label="狀態說明">
+        <span class="chip ok">已確認</span>
+        <span class="chip suggest">建議</span>
+        <span class="chip opt">選配</span>
+        <span class="chip check">請再確認</span>
+      </div>
+    </header>
+
+    <section class="stage" id="stage" aria-labelledby="stage-title">
+      <h2 id="stage-title" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">四日行程場景</h2>
+      <canvas id="journey" aria-hidden="true"></canvas>
+      <div class="fallback" id="stage-fallback" hidden>
+        <article>
+          <p class="d">24</p>
+          <p>週四 · 抵達北投<br>JX202，亞太飯店</p>
+          <button type="button" data-day-jump="day-24">看這一日</button>
+        </article>
+        <article>
+          <p class="d">25</p>
+          <p>週五 · 移往大直<br>薇閣，夏慕尼 20:00</p>
+          <button type="button" data-day-jump="day-25">看這一日</button>
+        </article>
+        <article>
+          <p class="d">26</p>
+          <p>週六 · 米津玄師<br>大巨蛋，門票請再確認</p>
+          <button type="button" data-day-jump="day-26">看這一日</button>
+        </article>
+        <article>
+          <p class="d">27</p>
+          <p>週日 · 返回澳門<br>送機目前 1 位成人</p>
+          <button type="button" data-day-jump="day-27">看這一日</button>
+        </article>
+      </div>
+    </section>
+    <div class="stage-nav" role="toolbar" aria-label="跳到各日">
+      <button type="button" data-day-jump="day-24" aria-current="true">24 北投</button>
+      <button type="button" data-day-jump="day-25">25 大直</button>
+      <button type="button" data-day-jump="day-26">26 演唱</button>
+      <button type="button" data-day-jump="day-27">27 返程</button>
+    </div>
+    <p class="stage-note" id="stage-note">四張卡片沿四日排列。點卡片或下方按鈕可跳到該日。關閉動態或無法使用 WebGL 時，改看平面卡片，文字行程仍然完整。</p>
+
+    <noscript>
+      <p class="noscript">瀏覽器未啟用 JavaScript。立體場景不會出現，下面的文字行程仍然完整。</p>
+    </noscript>
+
+    <section class="sheet" id="must-read">
+      <h2>出發前先看這六件</h2>
+      <p class="sub">這六項會影響當天能不能走完。頁面不改任何訂位。</p>
+      <ul class="caveat-list">
+        <li>
+          <span class="chip closed">閉館</span>
+          <strong>北投溫泉博物館整修中</strong>
+          2026/11/9 至 2027/10 閉館整修。這四天不把博物館排進行程。
+        </li>
+        <li>
+          <span class="chip check">請再確認</span>
+          <strong>抵達日的北投地熱谷</strong>
+          12 月 24 日地熱谷很可能於 17:00 結束。旅館入住時間是 16:00 之後，若要在結束前趕到，窗口很窄。開放時間請向園方再確認。此行沒有地熱谷的票或預約。
+        </li>
+        <li>
+          <span class="chip check">請再確認</span>
+          <strong>12 月 27 日送機目前是成人 1 位</strong>
+          去程接機是成人 2 位。回程送機的訂位寫明成人 1 位、兒童 0 位。第二位成人尚未在這筆送機裡。車型本身可坐較多人，人數仍以這筆訂位為準。
+        </li>
+        <li>
+          <span class="chip check">請再確認</span>
+          <strong>米津玄師演唱會門票尚未核對</strong>
+          藝人名用官方名稱「米津玄師」。門票沒有核對過，頁面上不把它當成已持有或已確認的場次。
+        </li>
+        <li>
+          <span class="chip check">請再確認</span>
+          <strong>演唱會結束時間尚未公布</strong>
+          官方沒有公布正式結束時間。頁面不填散場時刻。回旅館與隔天送機之間請自行留緩衝。
+        </li>
+        <li>
+          <span class="chip suggest">建議</span>
+          <strong>薇閣連續兩晚，向櫃檯確認即可</strong>
+          訂單是 12 月 25 日入住、27 日退房，連續兩晚。館方說明一般不提供連續住宿：入住次日中午 12:00 前先退房，再於入住時間重新辦理；若要連續住，請洽櫃檯，可能另計費用。出發前問一聲即可。
+        </li>
+      </ul>
+    </section>
+
+    <section class="sheet day" id="day-24">
+      <div class="day-head">
+        <h2>12 月 24 日 · 週四</h2>
+        <span>抵達 · 北投</span>
+      </div>
+      <div class="timeline">
+        <article class="item">
+          <div class="when"><time datetime="2026-12-24T10:45">10:45</time><div>12:30 抵達</div></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>星宇航空 JX202</h3>
+            <p>澳門國際機場 → 臺灣桃園國際機場第一航廈（T1）。經濟艙，空中巴士 A330-900，含餐膳。</p>
+            <ul class="meta">
+              <li>建議於起飛前約 3 小時到澳門國際機場辦理登機。各公司截止時間可能調整。</li>
+              <li>通知另建議提早線上報到與選位。本頁沒有座位紀錄。</li>
+            </ul>
+            <p><a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%BE%B3%E9%96%80%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4" target="_blank" rel="noopener noreferrer">澳門國際機場地圖</a></p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-24T13:00">13:00</time><div>用車</div></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span><span class="chip check">請再確認</span></div>
+            <h3>接機 · 桃園 T1 → 北投亞太飯店</h3>
+            <p>上車：臺灣桃園國際機場第一航廈。下車：北投亞太飯店，臺北市北投區幽雅路 31 號。航班編號 JX202。</p>
+            <ul class="meta">
+              <li>成人 2 位，兒童 0 位。</li>
+              <li>車型：舒適。說明為最多 4 位成人、2 件行李。</li>
+              <li>服務供應商：Trip.com Transfers。司機資料預計於當日 11:00（當地時間）前更新。</li>
+              <li>通知寫明：若接載時間前尚未更新司機資料，將免費退款並賠償。</li>
+              <li>2026 年 12 月 24 日 01:00（當地時間）前可免費取消。</li>
+              <li>費用 HK$222.85。緊急聯絡 +86-19153931227。</li>
+            </ul>
+            <p class="note">落地 12:30，用車 13:00，中間 30 分鐘。入境與提領行李若超過這段時間，請用原訂單頁與供應商對接合車。這份頁面不改用車時間。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-24T16:00">16:00 後</time><div>入住</div></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>北投亞太飯店</h3>
+            <p>臺北市北投區幽雅路 31 號（112）。經典和風客房，2 張日式被褥，有窗。1 間房、1 晚，最多 2 位成人。</p>
+            <ul class="meta">
+              <li>入住：12 月 24 日 16:00 後，此房型可於 16:00 至翌日 06:00 辦理入住。</li>
+              <li>退房：12 月 25 日 11:00 前。</li>
+              <li>餐膳：12 月 25 日，每間房 2 位早餐。當日形式可能是自助餐或套餐。</li>
+              <li>未按時辦理入住時，通知寫明不保證留房。</li>
+              <li>泳池須著泳衣、戴泳帽，兒童須由大人陪同。大眾風呂（裸湯）僅限 12 歲以上。</li>
+              <li>電話 +886-2-28983088 · service@apresort.com.tw</li>
+            </ul>
+            <p><a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E5%B9%BD%E9%9B%85%E8%B7%AF31%E8%99%9F" target="_blank" rel="noopener noreferrer">旅館地圖</a></p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when">下午</div>
+          <div>
+            <div class="chips"><span class="chip check">請再確認</span></div>
+            <h3>北投地熱谷</h3>
+            <p>沒有訂票，也沒有排定抵達時刻。抵達日很可能於 17:00 結束。若入住辦理在 16:00 之後才開始，能在結束前走到的時間很少。要去的話，先向園方確認當日開放時間。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when">整段行程</div>
+          <div>
+            <div class="chips"><span class="chip closed">閉館</span></div>
+            <h3>北投溫泉博物館</h3>
+            <p>2026/11/9 至 2027/10 整修閉館。這四天不安排參觀。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when">晚餐</div>
+          <div>
+            <div class="chips"><span class="chip opt">選配</span></div>
+            <h3>沒有已確認的晚餐</h3>
+            <p>24 日晚上沒有餐廳訂位。要外食請另行安排，頁面不補店名或時段。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sheet day" id="day-25">
+      <div class="day-head">
+        <h2>12 月 25 日 · 週五</h2>
+        <span>北投 → 大直</span>
+      </div>
+      <div class="timeline">
+        <article class="item">
+          <div class="when"><time datetime="2026-12-25T11:00">11:00 前</time></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>北投退房，含 2 位早餐</h3>
+            <p>早餐屬 12 月 25 日的房餐。退房時間是 11:00 前。早餐的供餐形式以當天旅館安排為準，可能是自助餐或套餐。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when">日間</div>
+          <div>
+            <div class="chips"><span class="chip check">請再確認</span></div>
+            <h3>北投到大直，尚未有接送訂位</h3>
+            <p>兩間旅館之間沒有已確認的車輛。行李與交通要另外安排。薇閣入住時間是 15:00 之後。頁面不新增這段訂位，也不估車程。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-25T15:00">15:00 後</time><div>入住</div></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>臺北大直薇閣精品旅館</h3>
+            <p>臺北市中山區敬業三路 11 號（104），捷運劍南路站 3 號出口旁。雙人房（15:00 後入住），1 張大床，部分房間有窗。1 間房、2 晚，最多 2 位成人。</p>
+            <ul class="meta">
+              <li>入住：12 月 25 日 15:00 後。</li>
+              <li>退房：12 月 27 日 12:00 前。</li>
+              <li>早餐：12 月 26 日、12 月 27 日，各每間房 2 位。25 日入住當天的早餐不在這筆房餐裡。</li>
+              <li>未按時辦理入住時，通知寫明不保證留房。</li>
+              <li>電話 +886-2-85027000-3 · service.dz@we-go.com.tw</li>
+            </ul>
+            <p class="note">連續兩晚的訂單，仍請向櫃檯確認。館方說明一般不提供連續住宿，入住次日中午 12:00 前須先退房再辦理入住；連續住可能另計費用。這只是行前對一下，訂位本身維持兩晚。</p>
+            <p><a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%95%AC%E6%A5%AD%E4%B8%89%E8%B7%AF11%E8%99%9F" target="_blank" rel="noopener noreferrer">旅館地圖</a></p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-25T15:30">15:30–19:45</time><div>步行</div></div>
+          <div>
+            <div class="chips"><span class="chip suggest">建議</span><span class="chip opt">選配</span></div>
+            <h3>大直步行：美麗華與商圈</h3>
+            <p>已取消迪化街，當日留在大直步行。耶誕日，不是耶誕夜。薇閣在捷運劍南路站 3 號出口旁。</p>
+            <ul class="meta">
+              <li>15:00–15:30：辦理入住、放行李。</li>
+              <li>15:30–18:30：步行至美麗華百樂園（敬業三路 20 號；距飯店約 200 公尺，約 3 至 5 分鐘）。1 樓水舞廣場有憤怒鳥主題耶誕樹，展期至 2027/1/3。12 月 25–27 日水舞廣場與海景大道有「華麗耶誕童話市集」，約 12:00–20:00（以現場為準）。百貨常見營業 11:00–22:00。</li>
+              <li>選配：摩天輪（公開資訊約 13:00–22:00，21:50 停售，一圈約 17 分鐘）。建議傍晚前排隊，耶誕日可能須等候。出發前再查美麗華公告。</li>
+              <li>18:30–19:20：沿劍南路、敬業三路與敬業二路商圈散步。</li>
+              <li>選配：若想看河岸，可縮短館內時間，沿敬業三路步行約 10 至 15 分鐘，經樂群一路基 16 號水門進入美堤河濱公園，可遠眺基隆河、大直橋與摩天輪夜景；不必排滿。12 月 19–20 日的河濱耶誕市集當日已結束，不要當成 12 月 25 日活動。</li>
+              <li>19:30–19:45：由飯店或美麗華步行至夏慕尼。</li>
+            </ul>
+            <p><a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%BE%8E%E9%BA%97%E8%8F%AF%E7%99%BE%E6%A8%82%E5%9C%92+%E6%95%AC%E6%A5%AD%E4%B8%89%E8%B7%AF20%E8%99%9F" target="_blank" rel="noopener noreferrer">美麗華地圖</a></p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-25T20:00">20:00–21:20</time></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>夏慕尼新香榭鐵板燒 · 臺北大直敬業店</h3>
+            <p>臺北市中山區敬業二路 199 號 2 樓（虹光 LIVE）。2 位已訂，沒有兒童椅。電話 02-27932363。</p>
+            <ul class="meta">
+              <li>座位保留 10 分鐘，請提早到。</li>
+              <li>訂位時段 20:00–21:20。</li>
+              <li>薇閣與餐廳相距約 200 公尺，步行約 3 至 5 分鐘，上樓另需數分鐘。走法：出飯店後沿敬業三路走向劍南路站／商圈，轉入敬業二路至 199 號，乘電梯上 2 樓。餐廳官方亦寫劍南路站 3 號出口步行約 5 分鐘。餐後原路步行返回薇閣。</li>
+            </ul>
+            <p><a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%95%AC%E6%A5%AD%E4%BA%8C%E8%B7%AF199%E8%99%9F" target="_blank" rel="noopener noreferrer">餐廳地圖</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sheet day" id="day-26">
+      <div class="day-head">
+        <h2>12 月 26 日 · 週六</h2>
+        <span>大直 · 演唱會</span>
+      </div>
+      <div class="timeline">
+        <article class="item">
+          <div class="when">早晨</div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>薇閣早餐，2 位</h3>
+            <p>這餐屬大直房餐。人仍住敬業三路 11 號，這天沒有另一間旅館。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when">上午</div>
+          <div>
+            <div class="chips"><span class="chip suggest">建議</span></div>
+            <h3>松山文創園區</h3>
+            <p>彈性安排，自行前往。沒有跟團或景點訂位。若要趕下午入場，請自行預留前往大巨蛋的時間。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-26T15:00">15:00</time><div>開放入場</div></div>
+          <div>
+            <div class="chips"><span class="chip check">請再確認</span></div>
+            <h3>米津玄師 WORLD TOUR / GHOST</h3>
+            <p>場地：臺北大巨蛋。藝人名以官方名稱「米津玄師」為準。門票是否已購尚未核實，請以實際持票為準，不把它當成已確認的場次。</p>
+            <ul class="meta">
+              <li>15:00 開放入場；18:00 開演。</li>
+              <li>最前／靠近舞台為 B2。</li>
+              <li>官方尚未公布正式結束時間。網頁 Eventernote 有約 20:30 的目安，僅供參考，不是官方時刻。回旅館與隔天送機之間請自行留緩衝。</li>
+              <li>背包與證件規定以主辦單位／場館當日公告為準。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when">散場後</div>
+          <div>
+            <div class="chips"><span class="chip opt">選配</span></div>
+            <h3>信義區耶誕燈飾</h3>
+            <p>視散場時間而定，不是必須行程。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sheet day" id="day-27">
+      <div class="day-head">
+        <h2>12 月 27 日 · 週日</h2>
+        <span>大直 → 澳門</span>
+      </div>
+      <div class="timeline">
+        <article class="item">
+          <div class="when">早晨</div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>薇閣早餐，2 位</h3>
+            <p>退房時間是 12:00 前。早餐用完再離開即可，供餐結束時間以旅館當天安排為準，頁面沒有另列的早餐截止時刻。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-27T12:00">12:00 前</time></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span></div>
+            <h3>退房 · 敬業三路 11 號</h3>
+            <p>行李要在 13:25 用車前整理好。送機上車點就是這間薇閣。</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-27T13:25">13:25</time><div>用車</div></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span><span class="chip check">請再確認</span></div>
+            <h3>送機 · 薇閣 → 桃園 T1</h3>
+            <p>上車：臺北大直薇閣精品旅館。下車：臺灣桃園國際機場第一航廈。航班編號 JX205。</p>
+            <ul class="meta">
+              <li>目前乘車人數：成人 1 位，兒童 0 位。</li>
+              <li>去程接機是成人 2 位。回程這筆若還有第二位成人同行，尚未包含在訂位人數裡。</li>
+              <li>車型：舒適。說明為最多 4 位成人、2 件行李。人數仍以訂位上的 1 位成人為準。</li>
+              <li>服務供應商：Trip.com Transfers。司機資料預計於當日 11:25（當地時間）前更新。</li>
+              <li>通知寫明：若接載時間前尚未更新司機資料，將免費退款並賠償。</li>
+              <li>2026 年 12 月 27 日 01:25（當地時間）前可免費取消。</li>
+              <li>費用 HK$249.33。緊急聯絡 +86-19153931227。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="when"><time datetime="2026-12-27T17:25">17:25</time><div>19:25 抵達</div></div>
+          <div>
+            <div class="chips"><span class="chip ok">已確認</span><span class="chip suggest">建議</span></div>
+            <h3>星宇航空 JX205</h3>
+            <p>臺灣桃園國際機場第一航廈（T1）→ 澳門國際機場。經濟艙，空中巴士 A330-900，含餐膳。</p>
+            <ul class="meta">
+              <li>建議於起飛前約 3 小時到達桃園國際機場辦理登機，約 14:25 抵達航廈。13:25 送機出發，請預留車程。</li>
+              <li>13:25 的送機是為了銜接這班 17:25 的航班。頁面不改這兩個已確認時間。</li>
+            </ul>
+            <p><a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%80%E8%88%AA%E5%BB%88" target="_blank" rel="noopener noreferrer">桃園機場第一航廈地圖</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sheet" id="quick">
+      <h2>速查</h2>
+      <p class="sub">同一批已確認內容的濃縮。狀態與上面各日相同。</p>
+      <ul class="ref-list">
+        <li>
+          <div class="chips"><span class="chip ok">已確認</span></div>
+          <h3>航班</h3>
+          <ul class="meta">
+            <li>去程 JX202：12 月 24 日 10:45 澳門國際機場 — 12:30 桃園 T1。</li>
+            <li>回程 JX205：12 月 27 日 17:25 桃園 T1 — 19:25 澳門國際機場。</li>
+            <li>兩段皆為星宇航空、經濟艙、空中巴士 A330-900、含餐膳。</li>
+            <li>機票須按航段順序使用。略過前段時，後段可能被取消。</li>
+          </ul>
+        </li>
+        <li>
+          <div class="chips"><span class="chip ok">已確認</span></div>
+          <h3>行李（此訂單，星宇）</h3>
+          <ul class="meta">
+            <li>隨身 1 件／人，須放在前方座位下方。與手提合計不超過每人 7 公斤。單件長闊高總和不超過 80 公分（30×40×10 公分）。</li>
+            <li>手提 1 件／人。與隨身合計不超過每人 7 公斤。單件不超過 56×36×23 公分。</li>
+            <li>託運 2 件／人，每件上限 23 公斤。長闊高總和不超過 158 公分。</li>
+          </ul>
+        </li>
+        <li>
+          <div class="chips"><span class="chip ok">已確認</span></div>
+          <h3>兩間旅館</h3>
+          <ul class="meta">
+            <li>12 月 24–25 日：北投亞太飯店，幽雅路 31 號。16:00 後入住，11:00 前退房。25 日早餐 2 位。</li>
+            <li>12 月 25–27 日：臺北大直薇閣精品旅館，敬業三路 11 號。15:00 後入住，27 日 12:00 前退房。26 日與 27 日早餐各 2 位。</li>
+            <li>2025 年起，因應環保政策，旅宿不再提供一次性備品。</li>
+          </ul>
+        </li>
+        <li>
+          <div class="chips"><span class="chip suggest">建議</span></div>
+          <h3>證件與報到</h3>
+          <ul class="meta">
+            <li>訂位時沒有要求先提供護照資料。辦理登機請帶有效護照或證件。</li>
+            <li>通知建議身分證件自出發日起至少仍有 6 個月效期。</li>
+            <li>若涉及過境簽證或單程回程機票要求，請向相關單位確認。</li>
+            <li>航班可能超賣。想留位，可提早線上報到與選位。</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>本頁依已確認訂位與行前整理寫成，不修改任何訂位，也不含訂位代號、訂單編號、旅館確認碼與接送驗證碼。建議、選配與請再確認的項目已分開標示。地熱谷的 17:00、演唱會門票與官方結束時間，都維持「請再確認」。</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var canvas = document.getElementById("journey");
+      var fallback = document.getElementById("stage-fallback");
+      var note = document.getElementById("stage-note");
+      var activeId = "day-24";
+      var focusCard = null;
+
+      var days = [
+        { id: "day-24", kicker: "12 / 24", title: "抵達北投", line: "JX202 · 亞太飯店" },
+        { id: "day-25", kicker: "12 / 25", title: "移往大直", line: "薇閣 · 夏慕尼" },
+        { id: "day-26", kicker: "12 / 26", title: "米津玄師", line: "大巨蛋 · 門票請再確認" },
+        { id: "day-27", kicker: "12 / 27", title: "返回澳門", line: "送機 1 位成人" }
+      ];
+
+      function showFallback(message) {
+        canvas.hidden = true;
+        fallback.hidden = false;
+        if (message) note.textContent = message;
+      }
+
+      function setActive(id, doScroll) {
+        activeId = id;
+        document.querySelectorAll("[data-day-jump]").forEach(function (btn) {
+          var on = btn.getAttribute("data-day-jump") === id;
+          if (btn.closest(".stage-nav")) btn.setAttribute("aria-current", on ? "true" : "false");
+        });
+        document.querySelectorAll(".nav a").forEach(function (a) {
+          a.setAttribute("aria-current", a.getAttribute("href") === "#" + id ? "true" : "false");
+        });
+        if (focusCard) focusCard(id);
+        if (doScroll) {
+          var el = document.getElementById(id);
+          if (el) el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        }
+      }
+
+      document.querySelectorAll("[data-day-jump]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setActive(btn.getAttribute("data-day-jump"), true);
+        });
+      });
+
+      if ("IntersectionObserver" in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) setActive(entry.target.id, false);
+          });
+        }, { rootMargin: "-45% 0px -48% 0px", threshold: 0.01 });
+        days.forEach(function (d) {
+          var el = document.getElementById(d.id);
+          if (el) obs.observe(el);
+        });
+      }
+
+      var motionWatch = window.matchMedia("(prefers-reduced-motion: reduce)");
+      if (motionWatch.addEventListener) {
+        motionWatch.addEventListener("change", function () { window.location.reload(); });
+      }
+
+      if (reduce) {
+        showFallback("已依系統的減少動態設定，改以平面卡片呈現。下方四日行程完整可讀。");
+        return;
+      }
+
+      function webglOk() {
+        try {
+          var test = document.createElement("canvas");
+          return !!(test.getContext("webgl2") || test.getContext("webgl"));
+        } catch (err) {
+          return false;
+        }
+      }
+
+      if (!webglOk()) {
+        showFallback("此瀏覽器無法使用 WebGL。下方四日行程完整可讀。");
+        return;
+      }
+
+      var script = document.createElement("script");
+      script.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
+      script.async = true;
+      script.onerror = function () {
+        showFallback("立體場景的程式庫沒有載入。下方四日行程完整可讀。");
+      };
+      script.onload = function () {
+        try { boot(); }
+        catch (err) { showFallback("立體場景無法完成。下方四日行程完整可讀。"); }
+      };
+      document.head.appendChild(script);
+
+      function paintCard(day, hot) {
+        var c = document.createElement("canvas");
+        c.width = 1024;
+        c.height = 1360;
+        var g = c.getContext("2d");
+        var grd = g.createLinearGradient(0, 0, 0, 1360);
+        grd.addColorStop(0, hot ? "#fff8ee" : "#f6f0e4");
+        grd.addColorStop(1, hot ? "#f0d7a4" : "#e6d4b4");
+        g.fillStyle = grd;
+        g.fillRect(0, 0, 1024, 1360);
+        g.strokeStyle = hot ? "#8a6232" : "#b08948";
+        g.lineWidth = 16;
+        g.strokeRect(28, 28, 968, 1304);
+        g.fillStyle = "#8a6232";
+        g.fillRect(88, 130, 120, 8);
+        g.fillStyle = "#1c1814";
+        g.font = "600 72px 'Noto Sans TC', sans-serif";
+        g.fillText(day.kicker, 88, 260);
+        g.font = "700 108px 'Noto Serif TC', serif";
+        g.fillText(day.title, 88, 430);
+        g.font = "500 52px 'Noto Sans TC', sans-serif";
+        g.fillStyle = "#5c554c";
+        g.fillText(day.line, 88, 560);
+        g.fillStyle = "rgba(138, 98, 50, 0.16)";
+        g.beginPath();
+        g.arc(820, 1080, 110, 0, Math.PI * 2);
+        g.fill();
+        return c;
+      }
+
+      function boot() {
+        var renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+        } catch (err) {
+          showFallback("無法建立立體場景。下方四日行程完整可讀。");
+          return;
+        }
+        if (!renderer.getContext()) {
+          showFallback("無法建立 WebGL。下方四日行程完整可讀。");
+          return;
+        }
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        renderer.setClearColor(0x000000, 0);
+
+        var scene = new THREE.Scene();
+        scene.fog = new THREE.Fog(0x121614, 7.5, 14);
+        var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 40);
+
+        scene.add(new THREE.AmbientLight(0xfff6ea, 0.62));
+        var key = new THREE.DirectionalLight(0xffe6c2, 0.95);
+        key.position.set(4, 7, 5);
+        scene.add(key);
+        var rim = new THREE.DirectionalLight(0xb7c7d6, 0.38);
+        rim.position.set(-5, 2, -4);
+        scene.add(rim);
+
+        var floor = new THREE.Mesh(
+          new THREE.CircleGeometry(6.2, 72),
+          new THREE.MeshStandardMaterial({ color: 0x0c100e, roughness: 0.94, metalness: 0.06 })
+        );
+        floor.rotation.x = -Math.PI / 2;
+        floor.position.y = -1.15;
+        scene.add(floor);
+
+        var ring = new THREE.Mesh(
+          new THREE.TorusGeometry(2.35, 0.012, 16, 160),
+          new THREE.MeshStandardMaterial({
+            color: 0xd7b56a,
+            metalness: 0.72,
+            roughness: 0.28,
+            emissive: 0x4a3514,
+            emissiveIntensity: 0.45
+          })
+        );
+        ring.rotation.x = Math.PI / 2;
+        ring.position.y = -1.08;
+        scene.add(ring);
+
+        var anchors = [
+          new THREE.Vector3(-1.72, -0.78, 0.12),
+          new THREE.Vector3(-0.58, -0.7, -0.08),
+          new THREE.Vector3(0.58, -0.74, 0.16),
+          new THREE.Vector3(1.72, -0.68, 0)
+        ];
+        var curve = new THREE.CatmullRomCurve3(anchors.map(function (p) { return p.clone(); }));
+        var tube = new THREE.Mesh(
+          new THREE.TubeGeometry(curve, 80, 0.018, 8, false),
+          new THREE.MeshStandardMaterial({
+            color: 0xe6c98a,
+            emissive: 0x6a4a18,
+            emissiveIntensity: 0.35,
+            metalness: 0.4,
+            roughness: 0.35
+          })
+        );
+        scene.add(tube);
+
+        var pearl = new THREE.Mesh(
+          new THREE.SphereGeometry(0.055, 24, 24),
+          new THREE.MeshStandardMaterial({ color: 0xfff4d8, emissive: 0xe6b450, emissiveIntensity: 0.85, roughness: 0.25 })
+        );
+        scene.add(pearl);
+
+        var cards = [];
+        days.forEach(function (day, i) {
+          var tex = new THREE.CanvasTexture(paintCard(day, false));
+          tex.encoding = THREE.sRGBEncoding;
+          tex.anisotropy = 8;
+          var mat = new THREE.MeshPhysicalMaterial({
+            map: tex,
+            roughness: 0.42,
+            metalness: 0.02,
+            clearcoat: 0.45,
+            clearcoatRoughness: 0.4
+          });
+          var mesh = new THREE.Mesh(new THREE.BoxGeometry(1.12, 1.52, 0.05), mat);
+          mesh.position.set(anchors[i].x, 0.18, anchors[i].z + 0.35);
+          mesh.rotation.y = (i - 1.5) * 0.08;
+          mesh.rotation.x = -0.04;
+          mesh.userData = { id: day.id, baseY: mesh.position.y, tex: tex, mat: mat };
+          scene.add(mesh);
+          cards.push(mesh);
+
+          var plinth = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.38, 0.46, 0.07, 28),
+            new THREE.MeshStandardMaterial({ color: 0x2a241c, metalness: 0.55, roughness: 0.35 })
+          );
+          plinth.position.set(anchors[i].x, -1.02, anchors[i].z + 0.35);
+          scene.add(plinth);
+        });
+
+        var count = window.innerWidth < 720 ? 36 : 70;
+        var positions = new Float32Array(count * 3);
+        var speeds = new Float32Array(count);
+        for (var n = 0; n < count; n++) {
+          positions[n * 3] = -1.72 + (Math.random() - 0.5) * 0.55;
+          positions[n * 3 + 1] = -0.4 + Math.random() * 1.8;
+          positions[n * 3 + 2] = 0.2 + Math.random() * 0.5;
+          speeds[n] = 0.15 + Math.random() * 0.35;
+        }
+        var pgeo = new THREE.BufferGeometry();
+        pgeo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+        var steam = new THREE.Points(
+          pgeo,
+          new THREE.PointsMaterial({ color: 0xf0e2c4, size: 0.028, transparent: true, opacity: 0.45, depthWrite: false })
+        );
+        scene.add(steam);
+
+        var pointer = new THREE.Vector2();
+        var ray = new THREE.Raycaster();
+        var draggingView = { x: 0, y: 0 };
+        var t = 0;
+        var running = true;
+
+        function retint() {
+          cards.forEach(function (mesh) {
+            var hot = mesh.userData.id === activeId;
+            var day = days.filter(function (d) { return d.id === mesh.userData.id; })[0];
+            mesh.userData.tex.image = paintCard(day, hot);
+            mesh.userData.tex.needsUpdate = true;
+          });
+        }
+
+        focusCard = function () { retint(); };
+
+        function resize() {
+          var w = canvas.clientWidth || canvas.parentElement.clientWidth;
+          var h = canvas.clientHeight || canvas.parentElement.clientHeight;
+          if (!w || !h) return;
+          camera.aspect = w / h;
+          var far = w / h < 1.2 ? 6.35 : 5.25;
+          camera.position.set(camera.position.x || 0, 0.55, far);
+          camera.lookAt(0, 0.02, 0);
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h, false);
+        }
+        resize();
+        window.addEventListener("resize", resize);
+
+        canvas.addEventListener("pointermove", function (ev) {
+          var rect = canvas.getBoundingClientRect();
+          pointer.x = ((ev.clientX - rect.left) / rect.width) * 2 - 1;
+          pointer.y = -((ev.clientY - rect.top) / rect.height) * 2 + 1;
+          draggingView.x = pointer.x;
+          draggingView.y = pointer.y;
+          ray.setFromCamera(pointer, camera);
+          var hit = ray.intersectObjects(cards);
+          canvas.style.cursor = hit.length ? "pointer" : "default";
+        });
+        function pointerFromEvent(ev) {
+          var rect = canvas.getBoundingClientRect();
+          pointer.x = ((ev.clientX - rect.left) / rect.width) * 2 - 1;
+          pointer.y = -((ev.clientY - rect.top) / rect.height) * 2 + 1;
+        }
+        canvas.addEventListener("pointerup", function (ev) {
+          pointerFromEvent(ev);
+          ray.setFromCamera(pointer, camera);
+          var hit = ray.intersectObjects(cards);
+          if (hit.length) setActive(hit[0].object.userData.id, true);
+        });
+
+        document.addEventListener("visibilitychange", function () {
+          running = !document.hidden;
+          if (running) requestAnimationFrame(frame);
+        });
+
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(retint);
+        }
+        retint();
+
+        function frame(now) {
+          if (!running) return;
+          t = now * 0.001;
+          var u = (t * 0.045) % 1;
+          pearl.position.copy(curve.getPointAt(u));
+          cards.forEach(function (mesh, i) {
+            var lift = mesh.userData.id === activeId ? 0.16 : 0;
+            var bob = Math.sin(t * 0.8 + i) * 0.03;
+            mesh.position.y = mesh.userData.baseY + bob + lift;
+          });
+          var attr = steam.geometry.attributes.position;
+          for (var i = 0; i < count; i++) {
+            var y = attr.getY(i) + speeds[i] * 0.004;
+            if (y > 1.5) y = -0.4;
+            attr.setY(i, y);
+          }
+          attr.needsUpdate = true;
+          camera.position.x += (draggingView.x * 0.35 - camera.position.x) * 0.04;
+          camera.position.y += (0.55 + draggingView.y * 0.1 - camera.position.y) * 0.04;
+          camera.lookAt(0, 0.02, 0);
+          renderer.render(scene, camera);
+          requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+      }
+    })();
+  </script>
+</body>
+</html>
